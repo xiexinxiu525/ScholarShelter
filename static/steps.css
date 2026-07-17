@@ -1,0 +1,3 @@
+.steps { background: #111b29; border: 1px solid var(--line); border-radius: 10px; padding: 13px 15px; margin: 15px 0; }
+.steps ol { padding-left: 22px; margin: 7px 0 0; }
+.steps li { margin: 8px 0; }

@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this project, please cite it as below."
+title: "學術共鳴防空洞: Theory-guided AI Wellbeing Support for Graduate Students"
+abstract: "A local research prototype that combines Chinese MacBERT, Valence-Arousal affect modeling, and quadrant-based low-intensity self-regulation support for graduate students."
+type: software
+authors:
+  - name: "Project contributors"
+keywords:
+  - affective computing
+  - Chinese NLP
+  - graduate wellbeing
+  - emotion regulation
+  - Valence-Arousal
+license: "NOASSERTION"
